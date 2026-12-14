@@ -1,6 +1,6 @@
-{
-  "version": "3.7",
-  "file": "MGT_VehicleHub_Firmware_3.7.bin",
-  "size": 988384,
-  "notes": "Raceworks CTS-131 19-point calibration (3.3V 1k pull-up default, fast seeded filter) & high-speed BLE 5.0 / USB-C OTA (MTU 517 + ROM CRC32)."
+﻿{
+    "version":  "3.7",
+    "file":  "MGT_VehicleHub_Firmware_3.7.bin",
+    "size":  988400,
+    "notes":  "Raceworks CTS-131 19-point calibration (3.3V 1k pull-up default, fast seeded filter) \u0026 high-speed BLE 5.0 / USB-C OTA (MTU 517 + ROM CRC32)."
 }
