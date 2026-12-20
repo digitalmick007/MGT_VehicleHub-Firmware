@@ -1,6 +1,6 @@
 {
-  "version": "3.9",
-  "file": "MGT_VehicleHub_Firmware_3.9.bin",
+  "version": "3.10",
+  "file": "MGT_VehicleHub_Firmware_3.10.bin",
   "size": 991216,
-  "notes": "Added Amplifier Remote Turn On (12V relay synced with Hudiy boot/exit over MGTHUB CAN 0x106/0x120 with 8s crash-failsafe watchdog, All-Off protection, and bidirectional Android App + HUDIY-Addon sync)."
+  "notes": "Fixed Amplifier Remote Turn On watchdog unsigned underflow that caused relay cycling on Hudiy heartbeat; updated failsafe timeout to 15 seconds with wrap-safe timing."
 }
