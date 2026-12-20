@@ -1,6 +1,6 @@
 {
-  "version": "3.8",
-  "file": "MGT_VehicleHub_Firmware_3.8.bin",
-  "size": 988656,
-  "notes": "Fan stage 1s upward dwell and 4 deg C downward hysteresis hold to prevent stage flickering."
+  "version": "3.9",
+  "file": "MGT_VehicleHub_Firmware_3.9.bin",
+  "size": 991216,
+  "notes": "Added Amplifier Remote Turn On (12V relay synced with Hudiy boot/exit over MGTHUB CAN 0x106/0x120 with 8s crash-failsafe watchdog, All-Off protection, and bidirectional Android App + HUDIY-Addon sync)."
 }
