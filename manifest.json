@@ -1,6 +1,6 @@
 {
-  "version": "3.11",
-  "file": "MGT_VehicleHub_Firmware_3.11.bin",
-  "size": 984768,
-  "notes": "Archived 42RE transmission control to MGT_TCS and repurposed CAN 0x102 as CAN_ID_SPEEDO_STATUS v3 (multiplier, input/output Hz, road speed, and fan enable flags)."
+  "version": "3.12",
+  "file": "MGT_VehicleHub_Firmware_3.12.bin",
+  "size": 985360,
+  "notes": "v3.12: Fixes rapid 3-5 km/h road speed fluctuation (8-pulse VSS averaging + adaptive smoothing, corrected deceleration glide, phase-preserving speedo output, CAN 0x102 km/h hysteresis)."
 }
