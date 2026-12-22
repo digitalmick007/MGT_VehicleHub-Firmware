@@ -1,6 +1,6 @@
 {
-  "version": "3.10",
-  "file": "MGT_VehicleHub_Firmware_3.10.bin",
-  "size": 991216,
-  "notes": "Fixed Amplifier Remote Turn On watchdog unsigned underflow that caused relay cycling on Hudiy heartbeat; updated failsafe timeout to 15 seconds with wrap-safe timing."
+  "version": "3.11",
+  "file": "MGT_VehicleHub_Firmware_3.11.bin",
+  "size": 984768,
+  "notes": "Archived 42RE transmission control to MGT_TCS and repurposed CAN 0x102 as CAN_ID_SPEEDO_STATUS v3 (multiplier, input/output Hz, road speed, and fan enable flags)."
 }
