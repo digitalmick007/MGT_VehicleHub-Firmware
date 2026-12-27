@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "3.13",
-    "file":  "MGT_VehicleHub_Firmware_3.13.bin",
-    "size":  987232,
-    "notes":  "v3.13: Two-way LED Zone Location sync (Front Grill, Under Car, Trunk/Boot, Interior Front, Interior Rear) across Android App, Hudiy, and 43DISPLAY via CAN 0x106 \u0026 0x120 (0x14)."
+    "version":  "3.14",
+    "file":  "MGT_VehicleHub_Firmware_3.14.bin",
+    "size":  991232,
+    "notes":  "v3.14: Selectable Speed Input / GPIO 4 Battery Voltmeter mode (J1 3.9k+560 ohm or 47k+6.8k divider + multimeter trim calibration) synced across Android App, 43DISPLAY, and Hudiy."
 }

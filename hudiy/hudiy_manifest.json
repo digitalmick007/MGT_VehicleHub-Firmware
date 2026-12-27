@@ -1,9 +1,9 @@
 {
-  "version": "1.6.2",
-  "commit": "4910e55",
-  "builtAt": "2026-12-27T22:00:42Z",
+  "version": "1.6.3",
+  "commit": "186a19c",
+  "builtAt": "2026-12-27T23:20:30Z",
   "file": "mgt_hudiy_update.tar.gz",
-  "size": 23262600,
-  "sha256": "a4423b896b2dd827a28fcd3bea9d59f6678499257758a69d7c6c726a866557a3",
-  "notes": "Two-way LED Zone Location sync across Android App, Hudiy, and 43DISPLAY over MGTHUB CAN"
+  "size": 23266645,
+  "sha256": "19aef2f3942bd74d8a60d51d057e147266f7c06b27be086409c6e599fabf5708",
+  "notes": "Selectable Speed Input / GPIO 4 Battery Voltmeter mode (OEM ZJ Voltmeter gauge, Topbar Volts pill, circuit presets & multimeter calibration) + LED Zone Location CAN sync"
 }
