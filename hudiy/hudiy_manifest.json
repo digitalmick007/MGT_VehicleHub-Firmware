@@ -1,9 +1,9 @@
 {
-  "version": "1.6.1",
-  "commit": "b06604c",
-  "builtAt": "2026-12-27T08:29:38Z",
+  "version": "1.6.2",
+  "commit": "4910e55",
+  "builtAt": "2026-12-27T22:00:42Z",
   "file": "mgt_hudiy_update.tar.gz",
-  "size": 23262258,
-  "sha256": "cd0a8c4e44593cf4dac76bfbfdebe3f80b258ce84c481f23cd77ac328ef2f230",
-  "notes": "Unified native Hudiy Settings UX (System: Background + Startup & Boot Logo; Audio: Amplifier Turn On + Microphone Test; Vehicle, MGT Modules, MGT Firmware & MGT Settings)"
+  "size": 23262600,
+  "sha256": "a4423b896b2dd827a28fcd3bea9d59f6678499257758a69d7c6c726a866557a3",
+  "notes": "Two-way LED Zone Location sync across Android App, Hudiy, and 43DISPLAY over MGTHUB CAN"
 }

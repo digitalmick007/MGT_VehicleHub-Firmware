@@ -1,6 +1,6 @@
-{
-  "version": "3.12",
-  "file": "MGT_VehicleHub_Firmware_3.12.bin",
-  "size": 985360,
-  "notes": "v3.12: Fixes rapid 3-5 km/h road speed fluctuation (8-pulse VSS averaging + adaptive smoothing, corrected deceleration glide, phase-preserving speedo output, CAN 0x102 km/h hysteresis)."
+﻿{
+    "version":  "3.13",
+    "file":  "MGT_VehicleHub_Firmware_3.13.bin",
+    "size":  987232,
+    "notes":  "v3.13: Two-way LED Zone Location sync (Front Grill, Under Car, Trunk/Boot, Interior Front, Interior Rear) across Android App, Hudiy, and 43DISPLAY via CAN 0x106 \u0026 0x120 (0x14)."
 }
