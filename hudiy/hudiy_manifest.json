@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
-  "commit": "766dc27",
-  "builtAt": "2026-12-27T03:14:38Z",
+  "version": "1.6.1",
+  "commit": "b06604c",
+  "builtAt": "2026-12-27T08:29:38Z",
   "file": "mgt_hudiy_update.tar.gz",
-  "size": 23255999,
-  "sha256": "3c41bd38f8c1212ed2cc4be9cbca92ebbee37ad2313dbbacc4ccc486ccbe2443",
-  "notes": "Multi-vehicle Cloud & USB System Updater (native PyQt5 10-inch full-screen UI) + 2-Car Fleet Deployment"
+  "size": 23262258,
+  "sha256": "cd0a8c4e44593cf4dac76bfbfdebe3f80b258ce84c481f23cd77ac328ef2f230",
+  "notes": "Unified native Hudiy Settings UX (System: Background + Startup & Boot Logo; Audio: Amplifier Turn On + Microphone Test; Vehicle, MGT Modules, MGT Firmware & MGT Settings)"
 }
