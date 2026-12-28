@@ -1,9 +1,9 @@
 {
-  "version": "1.6.3",
-  "commit": "186a19c",
-  "builtAt": "2026-12-27T23:20:30Z",
+  "version": "1.6.6",
+  "commit": "914fa07",
+  "builtAt": "2026-12-28T11:42:43Z",
   "file": "mgt_hudiy_update.tar.gz",
-  "size": 23266645,
-  "sha256": "19aef2f3942bd74d8a60d51d057e147266f7c06b27be086409c6e599fabf5708",
-  "notes": "Selectable Speed Input / GPIO 4 Battery Voltmeter mode (OEM ZJ Voltmeter gauge, Topbar Volts pill, circuit presets & multimeter calibration) + LED Zone Location CAN sync"
+  "size": 23283514,
+  "sha256": "92d06ce63db49523bcd1f66c6a9329ec164819a18baab322e0ab5175ce8ca317",
+  "notes": "Add Bluetooth Broadcast Name setting in Settings -> Bluetooth; move Audio Presets (User 1, User 2 & factory EQ presets) directly into Hudiy Equalizer page"
 }
